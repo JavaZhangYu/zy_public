@@ -33,6 +33,7 @@
 
 - 每集一个明确主题（如动作词/颜色/数字/礼貌短句），不贪多：核心词 3-5 个，短句 4-6 句（宁少勿密，动作段留白）
 - 效果目标：孩子看完能跟着喊出核心词、做出对应动作，并在生活场景里认出/用出至少 1-2 个词
+- **每集核心词必须是新词**：不得与已发布集数核心词重复（Push/Stop/Help/Thank you 等已教词不能再作核心词），旧词只能在结尾或简介复习 1 个；派单前先查词库台账（已教：颜色 red/yellow/blue/green；动作 push/stop/run/jump/help/got it、slow/careful/splash；up/down/catch it；数字 one-five/how many；duck/swim/mommy/come on/found you；please/share/yummy/thank you/happy；第8集 roll/big/snow/cold/snowman），方便家长按集带练新词
 - 教学设计：核心词在剧情高点出现、重复 2-3 次、动作即词义（TPR），结尾留跟读/互动停顿让孩子开口
 - 简介词表与家长带练脚本必须对应本集核心词，家长能照着在家里复现练习
 - 交付时在自检说明里写明：本集主题、核心词、预期孩子能学会什么
