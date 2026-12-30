@@ -1,0 +1,1 @@
+Placeholder file to create the music directory for series-bgm-standard.mp3. This file will be removed after the MP3 upload.
